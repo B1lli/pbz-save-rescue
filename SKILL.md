@@ -188,4 +188,5 @@ English:
 - `references/save-format.md`：容器和加密格式、JSON 各部分的含义、任务和分支的枚举、哪些差异算噪音。脚本报错、需要手改字段、或者遗憾不在任务系统里（比如宝箱、地图）时阅读。
 - `references/worked-example.md`：一次真实的完整挽救（见习医师）。
 - `references/recipes/`：任务配方，每个文件对应一个任务，都是从真实游戏内完成录下来的。
+- `references/prereq-rescues.md`：非任务类的前置情报补救（如坚岩护腕）。遗憾不在任务系统里、`regrets.py` 扫不出来时先查这里。
 - `references/quest_names.json`：任务类名对应的中文名。
