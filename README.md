@@ -32,7 +32,11 @@
 | 任务 | 文件 |
 |---|---|
 | 见习医师 | `references/recipes/JianXiYiShi.json` |
+| 救死扶伤 | `references/recipes/JiuSiFuShang.json` |
 | 白山秘闻（限定失败状态，见[适用范围](references/recipes/BaiShanMiWen.md)） | `references/recipes/BaiShanMiWen.json` |
+| 归途 | `references/recipes/GuiTu.json` |
+| 血肉之花（交付 NPC 不可见修复，见[适用范围](references/recipes/XueRouHua.md)） | `references/recipes/XueRouHua.json` |
+| 勿相忘 | `references/recipes/WuXiangWang.json` |
 | 赎罪名单 → 白雪儿（在[指定放走路线](references/recipes/BaiXue.md)补回后续） | `references/recipes/BaiXue.json` |
 
 如果你亲自补玩过某个任务，`transplant.py --save-recipe` 会把它保存成配方。欢迎提交 PR，让后来的玩家可以一键完成。
