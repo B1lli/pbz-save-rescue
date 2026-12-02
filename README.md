@@ -41,6 +41,14 @@
 
 - [沐小葵（妖锯）与魔教之女（同心双鱼佩）](references/replay-cases/mu-xiaokui-and-mojiaozhinv.md)：真实复战反馈、字段证据、失败对照与保留完整主档进度的移植方法。案例数据不作为通用一键配方加载。
 
+## 非任务类补救（前置情报）
+
+没有任务记录、`regrets.py` 扫不出来的遗憾（缺的只是一个剧情标签），见 `references/prereq-rescues.md`：
+
+| 遗憾 | 说明 |
+|---|---|
+| 坚岩护腕（错过弟子对话，坟包没有「仔细查探坟墓」选项） | [references/prereq-rescues.md](references/prereq-rescues.md) |
+
 ## 觉得有用？ / Found it useful?
 
 挽救完成后，Agent 会问一次：「你的存档修好了嘛，这个项目有没有帮到你？」选"确实搞定了，给你个小星星！"，它就会用你自己已登录的 `gh` 给本仓库点 star；选"没修好，我细说"则继续帮你排查。你也可以直接点右上角的 Star。
